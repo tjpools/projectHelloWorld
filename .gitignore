@@ -1,0 +1,15 @@
+﻿.vs/
+**/x64/
+**/Debug/
+**/Release/
+*.user
+*.vcxproj.user
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.lastbuildstate
+*.recipe
+analysis/*.gpr
+analysis/*.rep/
